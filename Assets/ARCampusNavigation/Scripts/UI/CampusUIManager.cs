@@ -1,0 +1,2 @@
+using UnityEngine; using UnityEngine.UI;
+namespace ARCampusNavigation { public class CampusUIManager:MonoBehaviour { public Text destination,distance,direction,instruction,status; public void SetDestination(string n,string i){destination.text="DESTINATION: "+n;instruction.text=i;status.text="ROUTE ACTIVE";} public void SetDistance(float d){distance.text="DISTANCE: "+d.ToString("0")+" m";} public void SetDirection(string v){direction.text="DIRECTION: "+v;} public void SetStatus(string s){status.text=s;} } }
